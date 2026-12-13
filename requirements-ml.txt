@@ -1,0 +1,49 @@
+# Machine-learning environment ("ml" conda env, Python 3.11, CPU-only)
+# Recreate with:
+#   conda create -n ml python=3.11 pip -y
+#   conda activate ml
+#   pip install -r requirements-ml.txt
+
+# --- Core numerical / data ---
+numpy
+scipy
+pandas
+sympy
+
+# --- Plotting ---
+matplotlib
+seaborn
+plotly
+
+# --- Classical ML and statistics (ESL / ISL material) ---
+scikit-learn
+statsmodels
+ISLP            # official Python companion to "An Introduction to Statistical Learning" (Hastie et al.)
+
+# --- Gradient boosting (ESL ch. 10) ---
+xgboost
+lightgbm
+catboost
+
+# --- Deep learning (ESL ch. 11), CPU builds ---
+torch
+torchvision
+tensorflow
+
+# --- Model tuning and interpretation ---
+optuna
+shap
+
+# --- Jupyter ---
+jupyterlab
+ipykernel
+ipywidgets
+nbformat
+nbconvert
+
+# --- Data access ---
+yfinance
+
+# --- Wolfram / Mathematica from Python ---
+wolframclient   # official Wolfram Client Library: calls Wolfram Engine / Mathematica from Python
+Mathics3        # open-source interpreter for the Wolfram (Mathematica) language
